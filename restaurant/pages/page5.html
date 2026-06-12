@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vegan Food Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f6fdf6; 
+            padding-bottom: 50px;
+        }
+
+        header {
+            background-color: #4CAF50; 
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav ul li {
+            margin-left: 25px;
+        }
+
+        .nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 15px;
+            display: block;
+            transition: background-color 0.3s;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .nav ul li a:hover {
+            background-color: #388E3C; 
+            color: #fff; 
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1, p {
+            text-align: center;
+            color: #4CAF50; 
+            margin-bottom: 10px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+        
+        .card {
+            background-color: #fff;
+            border: 2px solid #8BC34A; 
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4); 
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px; 
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            margin-bottom: 5px;
+            color: #333;
+            font-size: 1.2em;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #FF9800; 
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .btn {
+            background-color: #4CAF50; 
+            color: white;
+            padding: 8px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .btn:hover {
+            background-color: #388E3C;
+        }
+        
+        .desc {
+            font-size: 0.8em;
+            color: #666;
+            text-align: left;
+            padding: 0 5px;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 500px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav">
+            <a href="#" class="logo">Vegan</a>
+            
+            <ul>
+                <li><a href="#">Bowls</a></li>
+                <li><a href="#">Tofu</a></li>
+                <li><a href="#">Dessert</a></li>
+                <li><a href="#">Info</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>🌱 Healthy & Delicious Vegan Menu 🥗</h1>
+        <p>Enjoy our top five plant-based dishes, made with fresh ingredients.</p>
+
+        <div class="menu">
+            
+            <div class="card">
+                <img src="../img/ea.jpg" alt="Buddha Bowl">
+                <h3>Protein Power Bowl</h3>
+                <div class="price">₹ 390</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">A filling bowl with quinoa, roasted chickpeas, avocado, sweet potato, and a creamy tahini dressing.</p>
+            </div>
+
+            <div class="card">
+                <img src="../img/eb.jpg" alt="Tofu Scramble">
+                <h3>Savory Tofu Scramble</h3>
+                <div class="price">₹ 250</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Marinated and crumbled tofu cooked with turmeric, nutritional yeast, and fresh veggies. (Dairy-free)</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/ec.jpg" alt="Jackfruit Tacos">
+                <h3>Spicy Jackfruit Tacos</h3>
+                <div class="price">₹ 320</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Slow-cooked pulled jackfruit seasoned with smoky spices, served in soft tortillas with slaw.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/ed.jpg" alt="Lentil Soup">
+                <h3>Hearty Red Lentil Soup</h3>
+                <div class="price">₹ 190</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">A thick and warm soup made with red lentils, carrots, celery, and fresh herbs. (Gluten-free)</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/ee.jpg" alt="Black Bean Burger">
+                <h3>Classic Black Bean Burger</h3>
+                <div class="price">₹ 350</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Homemade patty made from black beans and spices, served on a bun with lettuce and tomato. (Meat-free)</p>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Green Eats</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dessert Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff9f0; 
+            padding-bottom: 50px;
+        }
+
+        header {
+            background-color: #d78b9b; 
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav ul li {
+            margin-left: 25px;
+        }
+
+        .nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 15px;
+            display: block;
+            transition: background-color 0.3s;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .nav ul li a:hover {
+            background-color: #b05c6c; 
+            color: #fff; 
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1, p {
+            text-align: center;
+            color: #d78b9b; 
+            margin-bottom: 10px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+        
+        .card {
+            background-color: #fff;
+            border: 2px solid #ffc0cb; 
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(215, 139, 155, 0.4); 
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px; 
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            margin-bottom: 5px;
+            color: #333;
+            font-size: 1.2em;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #6a0572; 
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .btn {
+            background-color: #d78b9b; 
+            color: white;
+            padding: 8px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .btn:hover {
+            background-color: #b05c6c;
+        }
+        
+        .desc {
+            font-size: 0.8em;
+            color: #666;
+            text-align: left;
+            padding: 0 5px;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 500px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav">
+            <a href="#" class="logo">Dessert</a>
+            
+            <ul>
+                <li><a href="#">Cakes</a></li>
+                <li><a href="#">Ice Cream</a></li>
+                <li><a href="#">Pastries</a></li>
+                <li><a href="#">Specials</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>🍰 Sweet Delights: Our Top 5 Desserts 🍦</h1>
+        <p>Indulge in our most popular and mouth-watering sweet creations.</p>
+
+        <div class="menu">
+            
+            <div class="card">
+                <img src="../img/da.jpg" alt="Chocolate Lava Cake">
+                <h3>Warm Chocolate Lava Cake</h3>
+                <div class="price">₹ 280</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Rich, dark chocolate cake with a gooey, molten center. Served with a scoop of vanilla ice cream.</p>
+            </div>
+
+            <div class="card">
+                <img src="../img/db.jpg" alt="Red Velvet Pastry">
+                <h3>Red Velvet Pastry</h3>
+                <div class="price">₹ 210</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Velvety soft red sponge layered with classic tangy cream cheese frosting. A true classic.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/dc.jpg" alt="New York Cheesecake">
+                <h3>New York Cheesecake</h3>
+                <div class="price">₹ 350</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Dense, creamy cheesecake baked on a graham cracker crust. Served plain or with berry compote.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/dd.jpg" alt="Brownie Sundae">
+                <h3>Sizzling Brownie Sundae</h3>
+                <div class="price">₹ 320</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Fudgy warm brownie topped with ice cream, chocolate sauce, and nuts, served on a sizzler plate.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/de.jpg" alt="Fruit Tart">
+                <h3>Fresh Fruit Tart</h3>
+                <div class="price">₹ 250</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Buttery shortcrust pastry filled with crème pâtissière and topped with a variety of seasonal fresh fruits.</p>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Sweet Treats</p>
+    </footer>
+
+</body>
+</html>

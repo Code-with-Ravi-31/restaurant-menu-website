@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Italian Food Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fcf8f7; 
+            padding-bottom: 50px;
+        }
+
+        header {
+            background-color: #008000; 
+            padding: 10px 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.8em;
+            font-weight: bold;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav ul li {
+            margin-left: 25px;
+        }
+
+        .nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 15px;
+            display: block;
+            transition: background-color 0.3s;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .nav ul li a:hover {
+            background-color: #cc0000; 
+            color: #fff; 
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1, p {
+            text-align: center;
+            color: #cc0000; 
+            margin-bottom: 10px;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+        
+        .card {
+            background-color: #fff;
+            border: 2px solid #008000; 
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 128, 0, 0.4); 
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px; 
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            margin-bottom: 5px;
+            color: #333;
+            font-size: 1.2em;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #cc0000; 
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .btn {
+            background-color: #cc0000; 
+            color: white;
+            padding: 8px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+            width: 100%;
+            margin-bottom: 8px;
+        }
+
+        .btn:hover {
+            background-color: #a00000;
+        }
+        
+        .desc {
+            font-size: 0.8em;
+            color: #666;
+            text-align: left;
+            padding: 0 5px;
+            line-height: 1.3;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 500px) {
+            .menu {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="nav">
+            <a href="#" class="logo">Italian</a>
+            
+            <ul>
+                <li><a href="#">Pizza</a></li>
+                <li><a href="#">Pasta</a></li>
+                <li><a href="#">Dessert</a></li>
+                <li><a href="#">Reserve</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>🍕 Authentic Italian Classics 🍝</h1>
+        <p>Experience the traditional flavors of Italy with our top five dishes.</p>
+
+        <div class="menu">
+            
+            <div class="card">
+                <img src="../img/ca.jpg" alt="Margherita Pizza">
+                <h3>Margherita Pizza</h3>
+                <div class="price">₹ 420</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Classic pizza with tomato sauce, fresh mozzarella, basil, and a drizzle of olive oil. (Simple & Authentic)</p>
+            </div>
+
+            <div class="card">
+                <img src="../img/cb.jpg" alt="Spaghetti Carbonara">
+                <h3>Spaghetti Carbonara</h3>
+                <div class="price">₹ 380</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Traditional Roman pasta dish with eggs, hard cheese, cured pork (Guanciale), and black pepper.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/cc.jpg" alt="Lasagna">
+                <h3>Beef Lasagna</h3>
+                <div class="price">₹ 490</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Layered pasta sheets baked with rich ground beef ragu, béchamel sauce, and mozzarella cheese.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/cd.jpg" alt="Tiramisu">
+                <h3>Classic Tiramisu</h3>
+                <div class="price">₹ 290</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Coffee-flavoured Italian dessert made of ladyfingers dipped in coffee, layered with mascarpone cheese.</p>
+            </div>
+            
+            <div class="card">
+                <img src="../img/ce.jpg" alt="Ravioli">
+                <h3>Spinach & Ricotta Ravioli</h3>
+                <div class="price">₹ 410</div>
+                <button class="btn">Order Now</button>
+                <p class="desc">Homemade pasta pockets filled with fresh ricotta cheese and spinach, served in a butter sage sauce.</p>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Italian Cuisine</p>
+    </footer>
+
+</body>
+</html>
